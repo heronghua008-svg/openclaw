@@ -1,0 +1,28 @@
+{
+  "providers": {
+    "custom-ark-cn-beijing-volces-com": {
+      "baseUrl": "https://ark.cn-beijing.volces.com/api/coding/v3",
+      "apiKey": "b83991ce-0380-4e29-a1b6-0818c2854ce5",
+      "api": "openai-completions",
+      "models": [
+        {
+          "id": "doubao-seed-2.0-code",
+          "name": "doubao-seed-2.0-code (Custom Provider)",
+          "reasoning": false,
+          "input": [
+            "text"
+          ],
+          "cost": {
+            "input": 0,
+            "output": 0,
+            "cacheRead": 0,
+            "cacheWrite": 0
+          },
+          "contextWindow": 16000,
+          "maxTokens": 4096,
+          "api": "openai-completions"
+        }
+      ]
+    }
+  }
+}
